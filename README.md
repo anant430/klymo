@@ -77,7 +77,7 @@ We fuse two complementary architectures:
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/Aditya26189/klymo.git
+git clone https://github.com/anant430/klymo.git
 cd klymo
 ```
 
@@ -390,10 +390,10 @@ If you use this code in your research, please cite:
 
 ```bibtex
 @software{worldstrat_ensemble_2026,
-  author = {Aditya26189},
+  author = {Anant430},
   title = {WorldStrat Ensemble: Robust Satellite Image Super-Resolution},
   year = {2026},
-  url = {https://github.com/Aditya26189/klymo}
+  url = {https://github.com/anant430/klymo}
 }
 ```
 

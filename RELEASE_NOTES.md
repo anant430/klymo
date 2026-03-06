@@ -146,15 +146,15 @@ else:
 ## 🐛 Bug Fixes
 
 ### Critical Fixes
-- **Fixed PSNR NaN propagation** ([#Issue 12](https://github.com/Aditya26189/klymo/issues/12))
+- **Fixed PSNR NaN propagation** (historical issue 12)
   - **Problem**: Division by zero when MSE < 1e-10
   - **Solution**: Return 100.0 dB for perfect reconstruction, 0.0 for failed computation
   
-- **Fixed normalization drift** ([#Issue 8](https://github.com/Aditya26189/klymo/issues/8))
+- **Fixed normalization drift** (historical issue 8)
   - **Problem**: Images normalized twice (training: raw→[0,1], inference: already [0,1]→[0,0.3])
   - **Solution**: Adaptive check: `if img.max() > 2.0: normalize else: clip`
 
-- **Fixed dimension mismatch for non-standard sizes** ([#Issue 15](https://github.com/Aditya26189/klymo/issues/15))
+- **Fixed dimension mismatch for non-standard sizes** (historical issue 15)
   - **Problem**: Models expect divisible-by-32 inputs
   - **Solution**: Padding to nearest 32px, then crop after SR
 
@@ -293,9 +293,8 @@ New documentation in v1.0:
 
 ## 🔗 Resources
 
-- [Release Artifacts](https://github.com/Aditya26189/klymo/releases/tag/v1.0.0)
-- [Changelog (Detailed)](https://github.com/Aditya26189/klymo/blob/main/CHANGELOG.md)
-- [Issue Tracker](https://github.com/Aditya26189/klymo/issues)
+- [Releases](https://github.com/anant430/klymo/releases)
+- [Issue Tracker](https://github.com/anant430/klymo/issues)
 
 ---
 

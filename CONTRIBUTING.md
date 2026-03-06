@@ -80,7 +80,7 @@ Implement per-image adaptive weighting based on local image statistics (variance
 # Fork the repo on GitHub, then:
 git clone https://github.com/YOUR_USERNAME/klymo.git
 cd klymo
-git remote add upstream https://github.com/Aditya26189/klymo.git
+git remote add upstream https://github.com/anant430/klymo.git
 ```
 
 ### 2. Create Virtual Environment

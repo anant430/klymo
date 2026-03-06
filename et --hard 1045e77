@@ -1,0 +1,33 @@
+[33m1045e77[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m update
+[33m5b5ed91[m update
+[33m4b4f96c[m update docs
+[33m9a36681[m final
+[33m00225e5[m[33m ([m[1;31morigin/main[m[33m)[m with ensemble
+[33me255d7e[m correct location for weights
+[33m410cf3e[m updated enrgan
+[33md07566a[m final models to run
+[33m4bbf395[m updated loss function
+[33mc080dee[m polishing
+[33m4adebc6[m city
+[33m3c37704[m city filter
+[33m1158a7a[m city filtering added
+[33m624560d[m ultra fast addition
+[33m13506b4[m final working models and archived not in use ones
+[33mb80e4d3[m eliminated other models
+[33mb3a2937[m correct swin2sr
+[33m8c88736[m working esrgan model
+[33m2eef323[m working swin2sr
+[33ma0ec82a[m patch 1
+[33m177baee[m Refactor installation cells in notebooks to clarify dependency installation
+[33m059b336[m pkg import change
+[33m2142c8b[m dataset change
+[33m1ae4116[m checkpoint and monitering added
+[33mb0b488d[m minor fix
+[33m5267f0b[m loss function and epoch added
+[33mfe8c448[m added pretrained models
+[33m4ca8b59[m added cacheing to each
+[33m1585d2e[m Enhance dataset loading efficiency with pre-caching functionality
+[33md606a1b[m pre-processing layer complete
+[33m28c1b23[m Enhance model-swin2sr with parallel image loading and caching; introduce model-swin2mose for optimized training with Swin2-MoSE architecture
+[33ma129858[m basic- pre-processing of all models done
+[33m3e3a583[m initial commit
